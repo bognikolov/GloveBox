@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:vm="clr-namespace:GloveBox.ViewModels"
+             x:Class="GloveBox.Views.VehicleDetailPage"
+             x:DataType="vm:VehicleDetailViewModel"
+             Title="{Binding Title}">
+
+    <Grid RowDefinitions="Auto,Auto,Auto,*,Auto" Padding="0">
+
+        <Border Grid.Row="0" Padding="16" Margin="16,12,16,0" StrokeShape="RoundRectangle 10"
+                Stroke="{AppThemeBinding Light=#E0E0E0, Dark=#3A3A3A}"
+                BackgroundColor="{AppThemeBinding Light=#F0EBFF, Dark=#2D2445}">
+            <Grid RowDefinitions="Auto,Auto,Auto,Auto" ColumnDefinitions="*,Auto">
+                <Label Grid.Row="0" Grid.Column="0" Text="{Binding LabelMakeField}" FontSize="12" TextColor="Gray" />
+                <Label Grid.Row="0" Grid.Column="1" Text="{Binding Vehicle.Make}" FontSize="14" FontAttributes="Bold" HorizontalOptions="End" />
+                <Label Grid.Row="1" Grid.Column="0" Text="{Binding LabelModelField}" FontSize="12" TextColor="Gray" />
+                <Label Grid.Row="1" Grid.Column="1" Text="{Binding Vehicle.Model}" FontSize="14" FontAttributes="Bold" HorizontalOptions="End" />
+                <Label Grid.Row="2" Grid.Column="0" Text="{Binding LabelYearField}" FontSize="12" TextColor="Gray" />
+                <Label Grid.Row="2" Grid.Column="1" Text="{Binding Vehicle.Year}" FontSize="14" FontAttributes="Bold" HorizontalOptions="End" />
+                <Button Grid.Row="3" Grid.ColumnSpan="2"
+                        Text="{Binding LabelEditVehicle}"
+                        Command="{Binding NavigateToEditVehicleCommand}"
+                        BackgroundColor="{AppThemeBinding Light=#E8E0FF, Dark=#3D2F6E}"
+                        TextColor="{AppThemeBinding Light=#512BD4, Dark=#AC99EA}"
+                        CornerRadius="8" HeightRequest="40" Margin="0,10,0,0" />
+            </Grid>
+        </Border>
+
+        <Label Grid.Row="0" Text="{Binding ErrorMessage}" IsVisible="{Binding HasError}"
+               TextColor="Red" HorizontalOptions="Center" Margin="16,4,16,0" />
+        <ActivityIndicator Grid.Row="0" IsRunning="{Binding IsBusy}" IsVisible="{Binding IsBusy}"
+                           HorizontalOptions="Center" Color="{AppThemeBinding Light=#512BD4, Dark=#AC99EA}" />
+
+        <Grid Grid.Row="1" ColumnDefinitions="*,*" Margin="16,12,16,0">
+            <Border Grid.Column="0" Padding="0" StrokeShape="RoundRectangle 8 8 0 0" StrokeThickness="0"
+                    BackgroundColor="{AppThemeBinding Light=#512BD4, Dark=#AC99EA}">
+                <Border.Triggers>
+                    <DataTrigger TargetType="Border" Binding="{Binding ShowFuel}" Value="False">
+                        <Setter Property="BackgroundColor" Value="{AppThemeBinding Light=#E0E0E0, Dark=#2A2A2A}" />
+                    </DataTrigger>
+                </Border.Triggers>
+                <Border.GestureRecognizers>
+                    <TapGestureRecognizer Command="{Binding ShowFuelTabCommand}" />
+                </Border.GestureRecognizers>
+                <Label Text="{Binding LabelFuelTab}" FontSize="14" FontAttributes="Bold"
+                       HorizontalOptions="Center" Padding="0,10">
+                    <Label.Triggers>
+                        <DataTrigger TargetType="Label" Binding="{Binding ShowFuel}" Value="True">
+                            <Setter Property="TextColor" Value="White" />
+                        </DataTrigger>
+                        <DataTrigger TargetType="Label" Binding="{Binding ShowFuel}" Value="False">
+                            <Setter Property="TextColor" Value="{AppThemeBinding Light=#666666, Dark=#AAAAAA}" />
+                        </DataTrigger>
+                    </Label.Triggers>
+                </Label>
+            </Border>
+            <Border Grid.Column="1" Padding="0" StrokeShape="RoundRectangle 8 8 0 0" StrokeThickness="0"
+                    BackgroundColor="{AppThemeBinding Light=#E0E0E0, Dark=#2A2A2A}">
+                <Border.Triggers>
+                    <DataTrigger TargetType="Border" Binding="{Binding ShowRepairs}" Value="True">
+                        <Setter Property="BackgroundColor" Value="{AppThemeBinding Light=#512BD4, Dark=#AC99EA}" />
+                    </DataTrigger>
+                </Border.Triggers>
+                <Border.GestureRecognizers>
+                    <TapGestureRecognizer Command="{Binding ShowRepairsTabCommand}" />
+                </Border.GestureRecognizers>
+                <Label Text="{Binding LabelRepairTab}" FontSize="14" FontAttributes="Bold"
+                       HorizontalOptions="Center" Padding="0,10">
+                    <Label.Triggers>
+                        <DataTrigger TargetType="Label" Binding="{Binding ShowRepairs}" Value="True">
+                            <Setter Property="TextColor" Value="White" />
+                        </DataTrigger>
+                        <DataTrigger TargetType="Label" Binding="{Binding ShowRepairs}" Value="False">
+                            <Setter Property="TextColor" Value="{AppThemeBinding Light=#666666, Dark=#AAAAAA}" />
+                        </DataTrigger>
+                    </Label.Triggers>
+                </Label>
+            </Border>
+        </Grid>
+
+        <Grid Grid.Row="3" Margin="16,0,16,0">
+
+            <CollectionView ItemsSource="{Binding FuelRecords}" SelectionMode="None"
+                            IsVisible="{Binding ShowFuel}">
+                <CollectionView.EmptyView>
+                    <Label Text="{Binding LabelNoFuel}" HorizontalOptions="Center" TextColor="Gray" Margin="0,16,0,0" />
+                </CollectionView.EmptyView>
+                <CollectionView.ItemTemplate>
+                    <DataTemplate x:DataType="vm:FuelRecordDisplayItem">
+                        <Border Margin="0,5,0,5" Padding="14" StrokeShape="RoundRectangle 10"
+                                Stroke="{AppThemeBinding Light=#E0E0E0, Dark=#3A3A3A}"
+                                BackgroundColor="{AppThemeBinding Light=#F8F8F8, Dark=#1E1E1E}">
+                            <Grid ColumnDefinitions="*,Auto,Auto,Auto" ColumnSpacing="8">
+                                <VerticalStackLayout Grid.Column="0" Spacing="2">
+                                    <Label Text="{Binding DateText}" FontSize="14" FontAttributes="Bold" />
+                                    <Label Text="{Binding DetailText}" FontSize="12" TextColor="Gray" />
+                                </VerticalStackLayout>
+                                <Label Grid.Column="1"
+                                       Text="{Binding TotalCostText}"
+                                       FontSize="14" FontAttributes="Bold"
+                                       VerticalOptions="Center"
+                                       TextColor="{AppThemeBinding Light=#512BD4, Dark=#AC99EA}"
+                                       Margin="0,0,4,0" />
+                                <Button Grid.Column="2"
+                                        Text="🧾" FontSize="16"
+                                        IsVisible="{Binding HasReceipt}"
+                                        Clicked="OnViewFuelReceiptClicked"
+                                        BackgroundColor="Transparent"
+                                        TextColor="{AppThemeBinding Light=#512BD4, Dark=#AC99EA}"
+                                        Padding="4,0" />
+                                <Button Grid.Column="3" Text="✏️" FontSize="16"
+                                        Clicked="OnEditFuelClicked"
+                                        BackgroundColor="Transparent"
+                                        TextColor="{AppThemeBinding Light=#512BD4, Dark=#AC99EA}"
+                                        Padding="4,0" />
+                            </Grid>
+                        </Border>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+
+            <CollectionView ItemsSource="{Binding RepairRecords}" SelectionMode="None"
+                            IsVisible="{Binding ShowRepairs}">
+                <CollectionView.EmptyView>
+                    <Label Text="{Binding LabelNoRepairs}" HorizontalOptions="Center" TextColor="Gray" Margin="0,16,0,0" />
+                </CollectionView.EmptyView>
+                <CollectionView.ItemTemplate>
+                    <DataTemplate x:DataType="vm:RepairRecordDisplayItem">
+                        <Border Margin="0,5,0,5" Padding="14" StrokeShape="RoundRectangle 10"
+                                Stroke="{AppThemeBinding Light=#E0E0E0, Dark=#3A3A3A}"
+                                BackgroundColor="{AppThemeBinding Light=#F8F8F8, Dark=#1E1E1E}">
+                            <Grid ColumnDefinitions="*,Auto,Auto,Auto" ColumnSpacing="8">
+                                <VerticalStackLayout Grid.Column="0" Spacing="2">
+                                    <Label Text="{Binding DateText}" FontSize="14" FontAttributes="Bold" />
+                                    <Label Text="{Binding Description}" FontSize="12" TextColor="Gray" LineBreakMode="TailTruncation" />
+                                </VerticalStackLayout>
+                                <Label Grid.Column="1"
+                                       Text="{Binding CostText}"
+                                       FontSize="14" FontAttributes="Bold"
+                                       VerticalOptions="Center"
+                                       TextColor="#E53935"
+                                       Margin="0,0,4,0" />
+                                <Button Grid.Column="2"
+                                        Text="🧾" FontSize="16"
+                                        IsVisible="{Binding HasReceipt}"
+                                        Clicked="OnViewRepairReceiptClicked"
+                                        BackgroundColor="Transparent"
+                                        TextColor="#E53935"
+                                        Padding="4,0" />
+                                <Button Grid.Column="3" Text="✏️" FontSize="16"
+                                        Clicked="OnEditRepairClicked"
+                                        BackgroundColor="Transparent"
+                                        TextColor="#E53935"
+                                        Padding="4,0" />
+                            </Grid>
+                        </Border>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+
+        </Grid>
+
+        <Button Grid.Row="4" Text="{Binding LabelAddFuel}"
+                Command="{Binding NavigateToAddFuelRecordCommand}"
+                IsVisible="{Binding ShowFuel}"
+                BackgroundColor="{AppThemeBinding Light=#512BD4, Dark=#AC99EA}"
+                TextColor="White" CornerRadius="10" Margin="16,8,16,16" HeightRequest="50" />
+        <Button Grid.Row="4" Text="{Binding LabelAddRepair}"
+                Command="{Binding NavigateToAddRepairRecordCommand}"
+                IsVisible="{Binding ShowRepairs}"
+                BackgroundColor="{AppThemeBinding Light=#512BD4, Dark=#AC99EA}"
+                TextColor="White" CornerRadius="10" Margin="16,8,16,16" HeightRequest="50" />
+
+    </Grid>
+</ContentPage>

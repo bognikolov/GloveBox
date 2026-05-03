@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+
+  <data name="MyVehicles" xml:space="preserve"><value>Моите Автомобили</value></data>
+  <data name="AddVehicle" xml:space="preserve"><value>+ Добави Автомобил</value></data>
+  <data name="NoVehicles" xml:space="preserve"><value>Няма автомобили. Добави първия си!</value></data>
+  <data name="Make" xml:space="preserve"><value>Марка</value></data>
+  <data name="Model" xml:space="preserve"><value>Модел</value></data>
+  <data name="Year" xml:space="preserve"><value>Година</value></data>
+  <data name="InitialOdometer" xml:space="preserve"><value>Начален Одометър (км)</value></data>
+  <data name="SaveVehicle" xml:space="preserve"><value>Запази Автомобил</value></data>
+  <data name="EditVehicle" xml:space="preserve"><value>Редактирай Автомобил</value></data>
+  <data name="DeleteVehicle" xml:space="preserve"><value>Изтрий Автомобил</value></data>
+  <data name="DeleteVehicleConfirm" xml:space="preserve"><value>Това ще изтрие и всички записи. Продължи?</value></data>
+  <data name="SaveChanges" xml:space="preserve"><value>Запази Промените</value></data>
+  <data name="VehicleDetails" xml:space="preserve"><value>Детайли за Автомобила</value></data>
+  <data name="FuelRecords" xml:space="preserve"><value>Гориво</value></data>
+  <data name="RepairRecords" xml:space="preserve"><value>Ремонти</value></data>
+  <data name="AddFuelRecord" xml:space="preserve"><value>+ Добави Зареждане</value></data>
+  <data name="AddRepairRecord" xml:space="preserve"><value>+ Добави Ремонт</value></data>
+  <data name="FuelFillUp" xml:space="preserve"><value>Детайли за Зареждане</value></data>
+  <data name="RepairDetails" xml:space="preserve"><value>Детайли за Ремонт</value></data>
+  <data name="Date" xml:space="preserve"><value>Дата</value></data>
+  <data name="Odometer" xml:space="preserve"><value>Одометър (км)</value></data>
+  <data name="Liters" xml:space="preserve"><value>Литри</value></data>
+  <data name="PricePerLiter" xml:space="preserve"><value>Цена на Литър</value></data>
+  <data name="Description" xml:space="preserve"><value>Описание</value></data>
+  <data name="Cost" xml:space="preserve"><value>Цена</value></data>
+  <data name="TotalCost" xml:space="preserve"><value>Обща Сума</value></data>
+  <data name="ReceiptPhoto" xml:space="preserve"><value>Снимка на Касова Бележка</value></data>
+  <data name="TakePhoto" xml:space="preserve"><value>📷  Снимай Касова Бележка</value></data>
+  <data name="PickPhoto" xml:space="preserve"><value>🖼️  Избери от Галерията</value></data>
+  <data name="NoPhoto" xml:space="preserve"><value>Няма направена снимка.</value></data>
+  <data name="SaveFuelRecord" xml:space="preserve"><value>Запази Зареждане</value></data>
+  <data name="SaveRepairRecord" xml:space="preserve"><value>Запази Ремонт</value></data>
+  <data name="EditFuelRecord" xml:space="preserve"><value>Редактирай Зареждане</value></data>
+  <data name="EditRepairRecord" xml:space="preserve"><value>Редактирай Ремонт</value></data>
+  <data name="DeleteRecord" xml:space="preserve"><value>Изтрий Запис</value></data>
+  <data name="DeleteFuelConfirm" xml:space="preserve"><value>Изтрий този запис за зареждане?</value></data>
+  <data name="DeleteRepairConfirm" xml:space="preserve"><value>Изтрий този запис за ремонт?</value></data>
+  <data name="NoFuelRecords" xml:space="preserve"><value>Няма записи за зареждане.</value></data>
+  <data name="NoRepairRecords" xml:space="preserve"><value>Няма записи за ремонти.</value></data>
+  <data name="Settings" xml:space="preserve"><value>Настройки</value></data>
+  <data name="Theme" xml:space="preserve"><value>Тема</value></data>
+  <data name="Language" xml:space="preserve"><value>Език</value></data>
+  <data name="Light" xml:space="preserve"><value>Светла</value></data>
+  <data name="Dark" xml:space="preserve"><value>Тъмна</value></data>
+  <data name="Delete" xml:space="preserve"><value>Изтрий</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Откажи</value></data>
+  <data name="EditVehicleBtn" xml:space="preserve"><value>✏️ Редактирай</value></data>
+  <data name="LabelMakeField" xml:space="preserve"><value>Марка</value></data>
+  <data name="LabelModelField" xml:space="preserve"><value>Модел</value></data>
+  <data name="LabelYearField" xml:space="preserve"><value>Година</value></data>
+  <data name="UnitKm" xml:space="preserve"><value>км.</value></data>
+  <data name="UnitL" xml:space="preserve"><value>л.</value></data>
+  <data name="UnitCurrency" xml:space="preserve"><value>€</value></data>
+</root>

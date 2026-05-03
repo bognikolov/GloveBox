@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="GloveBox.Views.PhotoViewerPage"
+             Title="Receipt"
+             BackgroundColor="Black">
+    <Grid>
+        <ScrollView HorizontalScrollBarVisibility="Never">
+            <Image x:Name="FullImage"
+                   Aspect="AspectFit"
+                   VerticalOptions="Center"
+                   HorizontalOptions="Center"
+                   MinimumHeightRequest="300" />
+        </ScrollView>
+        <Button Text="✕"
+                Clicked="OnCloseClicked"
+                BackgroundColor="#CC000000"
+                TextColor="White"
+                FontSize="22"
+                FontAttributes="Bold"
+                CornerRadius="28"
+                HeightRequest="56"
+                WidthRequest="56"
+                HorizontalOptions="End"
+                VerticalOptions="Start"
+                Margin="0,52,24,0" />
+    </Grid>
+</ContentPage>

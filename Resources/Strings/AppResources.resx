@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+
+  <data name="MyVehicles" xml:space="preserve"><value>My Vehicles</value></data>
+  <data name="AddVehicle" xml:space="preserve"><value>+ Add Vehicle</value></data>
+  <data name="NoVehicles" xml:space="preserve"><value>No vehicles found. Add your first vehicle!</value></data>
+  <data name="Make" xml:space="preserve"><value>Make</value></data>
+  <data name="Model" xml:space="preserve"><value>Model</value></data>
+  <data name="Year" xml:space="preserve"><value>Year</value></data>
+  <data name="InitialOdometer" xml:space="preserve"><value>Initial Odometer (km)</value></data>
+  <data name="SaveVehicle" xml:space="preserve"><value>Save Vehicle</value></data>
+  <data name="EditVehicle" xml:space="preserve"><value>Edit Vehicle</value></data>
+  <data name="DeleteVehicle" xml:space="preserve"><value>Delete Vehicle</value></data>
+  <data name="DeleteVehicleConfirm" xml:space="preserve"><value>This will also delete all fuel and repair records. Continue?</value></data>
+  <data name="SaveChanges" xml:space="preserve"><value>Save Changes</value></data>
+  <data name="VehicleDetails" xml:space="preserve"><value>Vehicle Details</value></data>
+  <data name="FuelRecords" xml:space="preserve"><value>Fuel</value></data>
+  <data name="RepairRecords" xml:space="preserve"><value>Repairs</value></data>
+  <data name="AddFuelRecord" xml:space="preserve"><value>+ Add Fuel Record</value></data>
+  <data name="AddRepairRecord" xml:space="preserve"><value>+ Add Repair Record</value></data>
+  <data name="FuelFillUp" xml:space="preserve"><value>Fuel Fill-Up Details</value></data>
+  <data name="RepairDetails" xml:space="preserve"><value>Repair Details</value></data>
+  <data name="Date" xml:space="preserve"><value>Date</value></data>
+  <data name="Odometer" xml:space="preserve"><value>Odometer (km)</value></data>
+  <data name="Liters" xml:space="preserve"><value>Liters</value></data>
+  <data name="PricePerLiter" xml:space="preserve"><value>Price Per Liter</value></data>
+  <data name="Description" xml:space="preserve"><value>Description</value></data>
+  <data name="Cost" xml:space="preserve"><value>Cost</value></data>
+  <data name="TotalCost" xml:space="preserve"><value>Total Cost</value></data>
+  <data name="ReceiptPhoto" xml:space="preserve"><value>Receipt Photo</value></data>
+  <data name="TakePhoto" xml:space="preserve"><value>📷  Take Photo of Receipt</value></data>
+  <data name="PickPhoto" xml:space="preserve"><value>🖼️  Pick from Gallery</value></data>
+  <data name="NoPhoto" xml:space="preserve"><value>No photo taken yet.</value></data>
+  <data name="SaveFuelRecord" xml:space="preserve"><value>Save Fuel Record</value></data>
+  <data name="SaveRepairRecord" xml:space="preserve"><value>Save Repair Record</value></data>
+  <data name="EditFuelRecord" xml:space="preserve"><value>Edit Fuel Record</value></data>
+  <data name="EditRepairRecord" xml:space="preserve"><value>Edit Repair Record</value></data>
+  <data name="DeleteRecord" xml:space="preserve"><value>Delete Record</value></data>
+  <data name="DeleteFuelConfirm" xml:space="preserve"><value>Delete this fuel record?</value></data>
+  <data name="DeleteRepairConfirm" xml:space="preserve"><value>Delete this repair record?</value></data>
+  <data name="NoFuelRecords" xml:space="preserve"><value>No fuel records yet.</value></data>
+  <data name="NoRepairRecords" xml:space="preserve"><value>No repair records yet.</value></data>
+  <data name="Settings" xml:space="preserve"><value>Settings</value></data>
+  <data name="Theme" xml:space="preserve"><value>Theme</value></data>
+  <data name="Language" xml:space="preserve"><value>Language</value></data>
+  <data name="Light" xml:space="preserve"><value>Light</value></data>
+  <data name="Dark" xml:space="preserve"><value>Dark</value></data>
+  <data name="Delete" xml:space="preserve"><value>Delete</value></data>
+  <data name="Cancel" xml:space="preserve"><value>Cancel</value></data>
+  <data name="EditVehicleBtn" xml:space="preserve"><value>✏️ Edit Vehicle</value></data>
+  <data name="LabelMakeField" xml:space="preserve"><value>Make</value></data>
+  <data name="LabelModelField" xml:space="preserve"><value>Model</value></data>
+  <data name="LabelYearField" xml:space="preserve"><value>Year</value></data>
+  <data name="UnitKm" xml:space="preserve"><value>km</value></data>
+  <data name="UnitL" xml:space="preserve"><value>L</value></data>
+  <data name="UnitCurrency" xml:space="preserve"><value>€</value></data>
+</root>
